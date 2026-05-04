@@ -1,0 +1,33 @@
+zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj: \
+ /home/huiming/zephyrproject/zephyr/lib/utils/hex.c \
+ /home/huiming/桌面/Projects/Legbot-RM-C/build-joint-test/zephyr/include/generated/zephyr/autoconf.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/toolchain/zephyr_stdint.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/lib/gcc/arm-zephyr-eabi/12.2.0/include/stddef.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/types.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/stdint.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/sys/cdefs.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/sys/config.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/machine/ieeefp.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/sys/features.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/picolibc.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/lib/gcc/arm-zephyr-eabi/12.2.0/include/float.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/machine/_default_types.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/sys/_intsup.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/sys/_stdint.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/errno.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/picolibc/include/sys/errno.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/util.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/util_macro.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/util_internal.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/util_loops.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/util_listify.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/util_internal_is_eq.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/util_internal_util_inc.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/util_internal_util_dec.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/util_internal_util_x2.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/toolchain.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/toolchain/gcc.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/toolchain/common.h \
+ /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/lib/gcc/arm-zephyr-eabi/12.2.0/include/stdbool.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/__assert.h \
+ /home/huiming/zephyrproject/zephyr/include/zephyr/sys/time_units.h

@@ -1,0 +1,2 @@
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ar qc libarch__arm__core.a CMakeFiles/arch__arm__core.dir/fatal.c.obj CMakeFiles/arch__arm__core.dir/nmi.c.obj CMakeFiles/arch__arm__core.dir/nmi_on_reset.S.obj CMakeFiles/arch__arm__core.dir/tls.c.obj
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ranlib libarch__arm__core.a

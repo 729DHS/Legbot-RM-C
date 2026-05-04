@@ -1,0 +1,2 @@
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ar qc libdrivers__sensor.a CMakeFiles/drivers__sensor.dir/sensor_decoders_init.c.obj CMakeFiles/drivers__sensor.dir/default_rtio_sensor.c.obj
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ranlib libdrivers__sensor.a

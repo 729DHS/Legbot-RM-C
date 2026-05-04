@@ -1,0 +1,2 @@
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ar qc libdrivers__flash.a CMakeFiles/drivers__flash.dir/flash_page_layout.c.obj CMakeFiles/drivers__flash.dir/flash_stm32.c.obj CMakeFiles/drivers__flash.dir/flash_stm32f4x.c.obj
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ranlib libdrivers__flash.a

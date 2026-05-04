@@ -1,0 +1,2 @@
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ar qc libdrivers__can__transceiver.a CMakeFiles/drivers__can__transceiver.dir/home/huiming/zephyrproject/zephyr/misc/empty_file.c.obj
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ranlib libdrivers__can__transceiver.a

@@ -1,0 +1,1735 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:228 (message)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:128 (project)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    message: |
+      The target system is: Generic - 3.7.0 - arm
+      The host system is: Linux - 6.17.0-23-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:128 (project)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld: /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/lib/libc.a(lib_a-exit.o): in function `exit':
+      exit.c:(.text.exit+0x34): undefined reference to `_exit'
+      collect2: error: ld returned 1 exit status
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:128 (project)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is GNU, found in:
+        /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/3.28.3/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:128 (project)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/bin/ld: /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/../../../../arm-zephyr-eabi/lib/libc.a(lib_a-exit.o): in function `exit':
+      exit.c:(.text.exit+0x34): undefined reference to `_exit'
+      collect2: error: ld returned 1 exit status
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:128 (project)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-g++ 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/3.28.3/CompilerIdCXX/CMakeCXXCompilerId.o
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:1131 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineASMCompiler.cmake:131 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:134 (enable_language)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      arm-zephyr-eabi-gcc (Zephyr SDK 0.17.0) 12.2.0
+      Copyright (C) 2022 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:144 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Dn2HZT"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Dn2HZT"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Dn2HZT'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3fa24/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3fa24.dir/build.make CMakeFiles/cmTC_3fa24.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Dn2HZT'
+        Building C object CMakeFiles/cmTC_3fa24.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -o CMakeFiles/cmTC_3fa24.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Dn2HZT/src.c
+        Linking C executable cmTC_3fa24
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3fa24.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_3fa24.dir/src.c.obj -o cmTC_3fa24 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Dn2HZT'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2402 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/linker_flags_template.cmake:11 (check_set_linker_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:37 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bzJn3i"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bzJn3i"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0_"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bzJn3i'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_84f06/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_84f06.dir/build.make CMakeFiles/cmTC_84f06.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bzJn3i'
+        Building C object CMakeFiles/cmTC_84f06.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0_  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -o CMakeFiles/cmTC_84f06.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bzJn3i/src.c
+        Linking C executable cmTC_84f06
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_84f06.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_84f06.dir/src.c.obj -o cmTC_84f06 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bzJn3i'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:35 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-V3ANqu"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-V3ANqu"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wall_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-V3ANqu'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f97bb/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f97bb.dir/build.make CMakeFiles/cmTC_f97bb.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-V3ANqu'
+        Building C object CMakeFiles/cmTC_f97bb.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wall_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wall -o CMakeFiles/cmTC_f97bb.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-V3ANqu/src.c
+        Linking C executable cmTC_f97bb
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f97bb.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_f97bb.dir/src.c.obj -o cmTC_f97bb 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-V3ANqu'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:35 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-sDEZlE"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-sDEZlE"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wformat__Wformat_security_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-sDEZlE'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cd056/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cd056.dir/build.make CMakeFiles/cmTC_cd056.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-sDEZlE'
+        Building C object CMakeFiles/cmTC_cd056.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wformat__Wformat_security_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wformat -Wformat-security -o CMakeFiles/cmTC_cd056.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-sDEZlE/src.c
+        Linking C executable cmTC_cd056
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cd056.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_cd056.dir/src.c.obj -o cmTC_cd056 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-sDEZlE'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:35 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-qYYsKK"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-qYYsKK"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wformat__Wformat_zero_length_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-qYYsKK'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cc70b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cc70b.dir/build.make CMakeFiles/cmTC_cc70b.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-qYYsKK'
+        Building C object CMakeFiles/cmTC_cc70b.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wformat__Wformat_zero_length_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wformat -Wformat-zero-length -o CMakeFiles/cmTC_cc70b.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-qYYsKK/src.c
+        Linking C executable cmTC_cc70b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cc70b.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_cc70b.dir/src.c.obj -o cmTC_cc70b 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-qYYsKK'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:42 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LOPXpz"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LOPXpz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wdouble_promotion_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LOPXpz'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_be4a6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_be4a6.dir/build.make CMakeFiles/cmTC_be4a6.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LOPXpz'
+        Building C object CMakeFiles/cmTC_be4a6.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wdouble_promotion_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wdouble-promotion -o CMakeFiles/cmTC_be4a6.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LOPXpz/src.c
+        Linking C executable cmTC_be4a6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_be4a6.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_be4a6.dir/src.c.obj -o cmTC_be4a6 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LOPXpz'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:44 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-HjEIYB"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-HjEIYB"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wpointer_sign_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-HjEIYB'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4a356/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4a356.dir/build.make CMakeFiles/cmTC_4a356.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-HjEIYB'
+        Building C object CMakeFiles/cmTC_4a356.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wpointer_sign_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wpointer-sign -o CMakeFiles/cmTC_4a356.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-HjEIYB/src.c
+        Linking C executable cmTC_4a356
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4a356.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_4a356.dir/src.c.obj -o cmTC_4a356 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-HjEIYB'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:47 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-M0y3x5"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-M0y3x5"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wpointer_arith_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-M0y3x5'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7d180/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7d180.dir/build.make CMakeFiles/cmTC_7d180.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-M0y3x5'
+        Building C object CMakeFiles/cmTC_7d180.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wpointer_arith_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wpointer-arith -o CMakeFiles/cmTC_7d180.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-M0y3x5/src.c
+        Linking C executable cmTC_7d180
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7d180.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_7d180.dir/src.c.obj -o cmTC_7d180 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-M0y3x5'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:50 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-wGdb6A"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-wGdb6A"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wexpansion_to_defined_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-wGdb6A'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f63b5/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f63b5.dir/build.make CMakeFiles/cmTC_f63b5.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-wGdb6A'
+        Building C object CMakeFiles/cmTC_f63b5.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wexpansion_to_defined_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wexpansion-to-defined -o CMakeFiles/cmTC_f63b5.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-wGdb6A/src.c
+        Linking C executable cmTC_f63b5
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f63b5.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_f63b5.dir/src.c.obj -o cmTC_f63b5 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-wGdb6A'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:60 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LGMJQo"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LGMJQo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wlogical_op_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LGMJQo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b97cb/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b97cb.dir/build.make CMakeFiles/cmTC_b97cb.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LGMJQo'
+        Building C object CMakeFiles/cmTC_b97cb.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wlogical_op_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wlogical-op -o CMakeFiles/cmTC_b97cb.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LGMJQo/src.c
+        Linking C executable cmTC_b97cb
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b97cb.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_b97cb.dir/src.c.obj -o cmTC_b97cb 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-LGMJQo'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:60 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2GwJ0X"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2GwJ0X"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wmissing_field_initializers_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2GwJ0X'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_38cc6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_38cc6.dir/build.make CMakeFiles/cmTC_38cc6.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2GwJ0X'
+        Building C object CMakeFiles/cmTC_38cc6.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wmissing_field_initializers_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wmissing-field-initializers -o CMakeFiles/cmTC_38cc6.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2GwJ0X/src.c
+        Linking C executable cmTC_38cc6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_38cc6.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_38cc6.dir/src.c.obj -o cmTC_38cc6 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2GwJ0X'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:75 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Ycs33a"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Ycs33a"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wpacked_bitfield_compat_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Ycs33a'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2a0ab/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2a0ab.dir/build.make CMakeFiles/cmTC_2a0ab.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Ycs33a'
+        Building C object CMakeFiles/cmTC_2a0ab.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wpacked_bitfield_compat_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wpacked-bitfield-compat -o CMakeFiles/cmTC_2a0ab.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Ycs33a/src.c
+        Linking C executable cmTC_2a0ab
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2a0ab.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_2a0ab.dir/src.c.obj -o cmTC_2a0ab 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Ycs33a'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:75 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Y6Idq1"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Y6Idq1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wvla_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Y6Idq1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_76386/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_76386.dir/build.make CMakeFiles/cmTC_76386.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Y6Idq1'
+        Building C object CMakeFiles/cmTC_76386.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wvla_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wvla -o CMakeFiles/cmTC_76386.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Y6Idq1/src.c
+        Linking C executable cmTC_76386
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_76386.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_76386.dir/src.c.obj -o cmTC_76386 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-Y6Idq1'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:94 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2QHM0n"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2QHM0n"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Wunused_but_set_variable_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2QHM0n'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6b336/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6b336.dir/build.make CMakeFiles/cmTC_6b336.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2QHM0n'
+        Building C object CMakeFiles/cmTC_6b336.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Wunused_but_set_variable_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Wunused-but-set-variable -o CMakeFiles/cmTC_6b336.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2QHM0n/src.c
+        Linking C executable cmTC_6b336
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6b336.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_6b336.dir/src.c.obj -o cmTC_6b336 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-2QHM0n'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:96 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x3czZo"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x3czZo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_Werror_implicit_int_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x3czZo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_14749/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_14749.dir/build.make CMakeFiles/cmTC_14749.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x3czZo'
+        Building C object CMakeFiles/cmTC_14749.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_Werror_implicit_int_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -Werror=implicit-int -o CMakeFiles/cmTC_14749.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x3czZo/src.c
+        Linking C executable cmTC_14749
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_14749.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_14749.dir/src.c.obj -o cmTC_14749 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x3czZo'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:175 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-JocHQj"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-JocHQj"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_mstack_protector_guard_global_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-JocHQj'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_74f5d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_74f5d.dir/build.make CMakeFiles/cmTC_74f5d.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-JocHQj'
+        Building C object CMakeFiles/cmTC_74f5d.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_mstack_protector_guard_global_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -mstack-protector-guard=global -o CMakeFiles/cmTC_74f5d.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-JocHQj/src.c
+        Linking C executable cmTC_74f5d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_74f5d.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_74f5d.dir/src.c.obj -o cmTC_74f5d 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-JocHQj'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:190 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-9DRC6N"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-9DRC6N"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fno_freestanding_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-9DRC6N'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ff4da/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ff4da.dir/build.make CMakeFiles/cmTC_ff4da.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-9DRC6N'
+        Building C object CMakeFiles/cmTC_ff4da.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fno_freestanding_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -fno-freestanding -o CMakeFiles/cmTC_ff4da.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-9DRC6N/src.c
+        Linking C executable cmTC_ff4da
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ff4da.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_ff4da.dir/src.c.obj -o cmTC_ff4da 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-9DRC6N'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:193 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-lVpj0o"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-lVpj0o"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_ffreestanding_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-lVpj0o'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a390c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a390c.dir/build.make CMakeFiles/cmTC_a390c.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-lVpj0o'
+        Building C object CMakeFiles/cmTC_a390c.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_ffreestanding_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -ffreestanding -o CMakeFiles/cmTC_a390c.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-lVpj0o/src.c
+        Linking C executable cmTC_a390c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a390c.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_a390c.dir/src.c.obj -o cmTC_a390c 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-lVpj0o'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2478 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/compiler/gcc/compiler_flags.cmake:209 (check_set_compiler_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:41 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-emzY6F"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-emzY6F"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_gdwarf_4_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-emzY6F'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_dfbe4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_dfbe4.dir/build.make CMakeFiles/cmTC_dfbe4.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-emzY6F'
+        Building C object CMakeFiles/cmTC_dfbe4.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_gdwarf_4_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -gdwarf-4 -o CMakeFiles/cmTC_dfbe4.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-emzY6F/src.c
+        Linking C executable cmTC_dfbe4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dfbe4.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_dfbe4.dir/src.c.obj -o cmTC_dfbe4 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-emzY6F'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2402 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/linker_flags.cmake:1 (check_set_linker_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aiKRjJ"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aiKRjJ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___print_memory_usage"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aiKRjJ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d63cc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d63cc.dir/build.make CMakeFiles/cmTC_d63cc.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aiKRjJ'
+        Building C object CMakeFiles/cmTC_d63cc.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___print_memory_usage  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--print-memory-usage -o CMakeFiles/cmTC_d63cc.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aiKRjJ/src.c
+        Linking C executable cmTC_d63cc
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d63cc.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--print-memory-usage CMakeFiles/cmTC_d63cc.dir/src.c.obj -o cmTC_d63cc 
+        Memory region         Used Size  Region Size  %age Used
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aiKRjJ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2402 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/gcc/linker_flags.cmake:10 (check_set_linker_property)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/linker_flags.cmake:22 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/target_toolchain_flags.cmake:42 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/kernel.cmake:148 (include)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:141 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "/home/huiming/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:3 (find_package)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rPpr0u"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rPpr0u"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__pg"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rPpr0u'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0c7c6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0c7c6.dir/build.make CMakeFiles/cmTC_0c7c6.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rPpr0u'
+        Building C object CMakeFiles/cmTC_0c7c6.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__pg  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -pg -o CMakeFiles/cmTC_0c7c6.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rPpr0u/src.c
+        Linking C executable cmTC_0c7c6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0c7c6.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -pg CMakeFiles/cmTC_0c7c6.dir/src.c.obj -o cmTC_0c7c6 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rPpr0u'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2321 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:135 (target_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/target_base.cmake:13 (zephyr_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:364 (toolchain_ld_base)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bBFn9l"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bBFn9l"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__mcpu_cortex_m4__mthumb__mabi_aapcs__mfp16_format_ieee__mtp_soft"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bBFn9l'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_eb57a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_eb57a.dir/build.make CMakeFiles/cmTC_eb57a.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bBFn9l'
+        Building C object CMakeFiles/cmTC_eb57a.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__mcpu_cortex_m4__mthumb__mabi_aapcs__mfp16_format_ieee__mtp_soft  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -mcpu=cortex-m4 -mthumb -mabi=aapcs -mfp16-format=ieee -mtp=soft -o CMakeFiles/cmTC_eb57a.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bBFn9l/src.c
+        Linking C executable cmTC_eb57a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_eb57a.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -mcpu=cortex-m4 -mthumb -mabi=aapcs -mfp16-format=ieee -mtp=soft CMakeFiles/cmTC_eb57a.dir/src.c.obj -o cmTC_eb57a 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-bBFn9l'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2321 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:135 (target_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/target_base.cmake:17 (zephyr_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:364 (toolchain_ld_base)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-nIvHQT"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-nIvHQT"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___gc_sections"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-nIvHQT'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f5210/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f5210.dir/build.make CMakeFiles/cmTC_f5210.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-nIvHQT'
+        Building C object CMakeFiles/cmTC_f5210.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___gc_sections  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--gc-sections -o CMakeFiles/cmTC_f5210.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-nIvHQT/src.c
+        Linking C executable cmTC_f5210
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f5210.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--gc-sections CMakeFiles/cmTC_f5210.dir/src.c.obj -o cmTC_f5210 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-nIvHQT'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2321 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:135 (target_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/target_base.cmake:17 (zephyr_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:364 (toolchain_ld_base)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-AlflsQ"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-AlflsQ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___build_id_none"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-AlflsQ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f1f5f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f1f5f.dir/build.make CMakeFiles/cmTC_f1f5f.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-AlflsQ'
+        Building C object CMakeFiles/cmTC_f1f5f.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___build_id_none  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--build-id=none -o CMakeFiles/cmTC_f1f5f.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-AlflsQ/src.c
+        Linking C executable cmTC_f1f5f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1f5f.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--build-id=none CMakeFiles/cmTC_f1f5f.dir/src.c.obj -o cmTC_f1f5f 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-AlflsQ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2321 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:135 (target_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2003 (zephyr_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/target_base.cmake:24 (zephyr_ld_option_ifdef)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:364 (toolchain_ld_base)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-YMt0TY"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-YMt0TY"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___sort_common_descending"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-YMt0TY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5cfa0/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5cfa0.dir/build.make CMakeFiles/cmTC_5cfa0.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-YMt0TY'
+        Building C object CMakeFiles/cmTC_5cfa0.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___sort_common_descending  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--sort-common=descending -o CMakeFiles/cmTC_5cfa0.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-YMt0TY/src.c
+        Linking C executable cmTC_5cfa0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5cfa0.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--sort-common=descending CMakeFiles/cmTC_5cfa0.dir/src.c.obj -o cmTC_5cfa0 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-YMt0TY'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2321 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:135 (target_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2003 (zephyr_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/target_base.cmake:24 (zephyr_ld_option_ifdef)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:364 (toolchain_ld_base)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aOjQK1"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aOjQK1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___sort_section_alignment"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aOjQK1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3e336/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3e336.dir/build.make CMakeFiles/cmTC_3e336.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aOjQK1'
+        Building C object CMakeFiles/cmTC_3e336.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___sort_section_alignment  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--sort-section=alignment -o CMakeFiles/cmTC_3e336.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aOjQK1/src.c
+        Linking C executable cmTC_3e336
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3e336.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--sort-section=alignment CMakeFiles/cmTC_3e336.dir/src.c.obj -o cmTC_3e336 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-aOjQK1'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2321 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:135 (target_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/target_baremetal.cmake:8 (zephyr_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:373 (toolchain_ld_baremetal)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6PJTjh"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6PJTjh"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__nostdlib"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6PJTjh'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c892d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c892d.dir/build.make CMakeFiles/cmTC_c892d.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6PJTjh'
+        Building C object CMakeFiles/cmTC_c892d.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__nostdlib  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -nostdlib -o CMakeFiles/cmTC_c892d.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6PJTjh/src.c
+        Linking C executable cmTC_c892d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c892d.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -nostdlib CMakeFiles/cmTC_c892d.dir/src.c.obj -o cmTC_c892d 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6PJTjh'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2321 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:135 (target_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/target_baremetal.cmake:8 (zephyr_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:373 (toolchain_ld_baremetal)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-o3V8xY"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-o3V8xY"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__static"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-o3V8xY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3c10a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3c10a.dir/build.make CMakeFiles/cmTC_3c10a.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-o3V8xY'
+        Building C object CMakeFiles/cmTC_3c10a.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__static  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -static -o CMakeFiles/cmTC_3c10a.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-o3V8xY/src.c
+        Linking C executable cmTC_3c10a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3c10a.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -static CMakeFiles/cmTC_3c10a.dir/src.c.obj -o cmTC_3c10a 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-o3V8xY'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2321 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:135 (target_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/target_baremetal.cmake:8 (zephyr_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:373 (toolchain_ld_baremetal)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-oogpr1"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-oogpr1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl__X"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-oogpr1'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ba16d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ba16d.dir/build.make CMakeFiles/cmTC_ba16d.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-oogpr1'
+        Building C object CMakeFiles/cmTC_ba16d.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl__X  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,-X -o CMakeFiles/cmTC_ba16d.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-oogpr1/src.c
+        Linking C executable cmTC_ba16d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ba16d.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,-X CMakeFiles/cmTC_ba16d.dir/src.c.obj -o cmTC_ba16d 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-oogpr1'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2321 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:135 (target_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/target_baremetal.cmake:8 (zephyr_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:373 (toolchain_ld_baremetal)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-mDZXzC"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-mDZXzC"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl__N"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-mDZXzC'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b7c8e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b7c8e.dir/build.make CMakeFiles/cmTC_b7c8e.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-mDZXzC'
+        Building C object CMakeFiles/cmTC_b7c8e.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl__N  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,-N -o CMakeFiles/cmTC_b7c8e.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-mDZXzC/src.c
+        Linking C executable cmTC_b7c8e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b7c8e.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,-N CMakeFiles/cmTC_b7c8e.dir/src.c.obj -o cmTC_b7c8e 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-mDZXzC'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2321 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:135 (target_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/linker/ld/target_baremetal.cmake:30 (zephyr_ld_options)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:373 (toolchain_ld_baremetal)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QlZ159"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QlZ159"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___orphan_handling_warn"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QlZ159'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3b326/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3b326.dir/build.make CMakeFiles/cmTC_3b326.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QlZ159'
+        Building C object CMakeFiles/cmTC_3b326.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___orphan_handling_warn  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--orphan-handling=warn -o CMakeFiles/cmTC_3b326.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QlZ159/src.c
+        Linking C executable cmTC_3b326
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3b326.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 -Wl,--orphan-handling=warn CMakeFiles/cmTC_3b326.dir/src.c.obj -o cmTC_3b326 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QlZ159'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2299 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2275 (target_cc_option_fallback)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:126 (target_cc_option)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:430 (zephyr_cc_option)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-k2gj2G"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-k2gj2G"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fno_asynchronous_unwind_tables_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-k2gj2G'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1a4e7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1a4e7.dir/build.make CMakeFiles/cmTC_1a4e7.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-k2gj2G'
+        Building C object CMakeFiles/cmTC_1a4e7.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fno_asynchronous_unwind_tables_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -fno-asynchronous-unwind-tables -o CMakeFiles/cmTC_1a4e7.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-k2gj2G/src.c
+        Linking C executable cmTC_1a4e7
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1a4e7.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_1a4e7.dir/src.c.obj -o cmTC_1a4e7 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-k2gj2G'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2299 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2275 (target_cc_option_fallback)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:126 (target_cc_option)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:438 (zephyr_cc_option)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-ROBPgq"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-ROBPgq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_ftls_model_local_exec_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-ROBPgq'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0352e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0352e.dir/build.make CMakeFiles/cmTC_0352e.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-ROBPgq'
+        Building C object CMakeFiles/cmTC_0352e.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_ftls_model_local_exec_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -ftls-model=local-exec -o CMakeFiles/cmTC_0352e.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-ROBPgq/src.c
+        Linking C executable cmTC_0352e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0352e.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_0352e.dir/src.c.obj -o cmTC_0352e 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-ROBPgq'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2299 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2275 (target_cc_option_fallback)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:126 (target_cc_option)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:458 (zephyr_cc_option)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QGT2rZ"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QGT2rZ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fno_reorder_functions_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QGT2rZ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c2ba7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c2ba7.dir/build.make CMakeFiles/cmTC_c2ba7.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QGT2rZ'
+        Building C object CMakeFiles/cmTC_c2ba7.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fno_reorder_functions_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -fno-reorder-functions -o CMakeFiles/cmTC_c2ba7.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QGT2rZ/src.c
+        Linking C executable cmTC_c2ba7
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c2ba7.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_c2ba7.dir/src.c.obj -o cmTC_c2ba7 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-QGT2rZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2299 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2275 (target_cc_option_fallback)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:126 (target_cc_option)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:465 (zephyr_cc_option)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-soKqz6"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-soKqz6"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check__param_min_pagesize_0_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-soKqz6'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8fd9a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8fd9a.dir/build.make CMakeFiles/cmTC_8fd9a.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-soKqz6'
+        Building C object CMakeFiles/cmTC_8fd9a.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck__param_min_pagesize_0_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   --param=min-pagesize=0 -o CMakeFiles/cmTC_8fd9a.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-soKqz6/src.c
+        Linking C executable cmTC_8fd9a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8fd9a.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_8fd9a.dir/src.c.obj -o cmTC_8fd9a 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-soKqz6'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2299 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2275 (target_cc_option_fallback)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:126 (target_cc_option)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:468 (zephyr_cc_option)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rguG2f"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rguG2f"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fno_defer_pop_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rguG2f'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2c6b4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2c6b4.dir/build.make CMakeFiles/cmTC_2c6b4.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rguG2f'
+        Building C object CMakeFiles/cmTC_2c6b4.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fno_defer_pop_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -fno-defer-pop -o CMakeFiles/cmTC_2c6b4.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rguG2f/src.c
+        Linking C executable cmTC_2c6b4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2c6b4.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_2c6b4.dir/src.c.obj -o cmTC_2c6b4 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-rguG2f'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2299 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2275 (target_cc_option_fallback)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:126 (target_cc_option)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:487 (zephyr_cc_option)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-XARhfq"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-XARhfq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fmacro_prefix_map__home_huiming________Projects_Legbot_RM_C_apps_chassis_base_CMAKE_SOURCE_DIR_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-XARhfq'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f1f0f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f1f0f.dir/build.make CMakeFiles/cmTC_f1f0f.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-XARhfq'
+        Building C object CMakeFiles/cmTC_f1f0f.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fmacro_prefix_map__home_huiming________Projects_Legbot_RM_C_apps_chassis_base_CMAKE_SOURCE_DIR_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -fmacro-prefix-map=/home/huiming/桌面/Projects/Legbot-RM-C/apps/chassis_base=CMAKE_SOURCE_DIR -o CMakeFiles/cmTC_f1f0f.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-XARhfq/src.c
+        Linking C executable cmTC_f1f0f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1f0f.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_f1f0f.dir/src.c.obj -o cmTC_f1f0f 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-XARhfq'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2299 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2275 (target_cc_option_fallback)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:126 (target_cc_option)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:488 (zephyr_cc_option)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-eFyd86"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-eFyd86"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fmacro_prefix_map__home_huiming_zephyrproject_zephyr_ZEPHYR_BASE_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-eFyd86'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_139cf/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_139cf.dir/build.make CMakeFiles/cmTC_139cf.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-eFyd86'
+        Building C object CMakeFiles/cmTC_139cf.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fmacro_prefix_map__home_huiming_zephyrproject_zephyr_ZEPHYR_BASE_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -fmacro-prefix-map=/home/huiming/zephyrproject/zephyr=ZEPHYR_BASE -o CMakeFiles/cmTC_139cf.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-eFyd86/src.c
+        Linking C executable cmTC_139cf
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_139cf.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_139cf.dir/src.c.obj -o cmTC_139cf 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-eFyd86'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2299 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2275 (target_cc_option_fallback)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:126 (target_cc_option)"
+      - "/home/huiming/zephyrproject/zephyr/CMakeLists.txt:490 (zephyr_cc_option)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x0AUxt"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x0AUxt"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fmacro_prefix_map__home_huiming_zephyrproject_WEST_TOPDIR_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x0AUxt'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e89ce/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e89ce.dir/build.make CMakeFiles/cmTC_e89ce.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x0AUxt'
+        Building C object CMakeFiles/cmTC_e89ce.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fmacro_prefix_map__home_huiming_zephyrproject_WEST_TOPDIR_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -fmacro-prefix-map=/home/huiming/zephyrproject=WEST_TOPDIR -o CMakeFiles/cmTC_e89ce.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x0AUxt/src.c
+        Linking C executable cmTC_e89ce
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e89ce.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_e89ce.dir/src.c.obj -o cmTC_e89ce 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-x0AUxt'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2299 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2275 (target_cc_option_fallback)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:126 (target_cc_option)"
+      - "/home/huiming/zephyrproject/zephyr/arch/common/CMakeLists.txt:37 (zephyr_cc_option)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6de6Ox"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6de6Ox"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_ffunction_sections_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6de6Ox'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a04b1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a04b1.dir/build.make CMakeFiles/cmTC_a04b1.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6de6Ox'
+        Building C object CMakeFiles/cmTC_a04b1.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_ffunction_sections_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -ffunction-sections -o CMakeFiles/cmTC_a04b1.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6de6Ox/src.c
+        Linking C executable cmTC_a04b1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a04b1.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_a04b1.dir/src.c.obj -o cmTC_a04b1 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-6de6Ox'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2260 (check_c_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:1114 (check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2299 (zephyr_check_compiler_flag)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:2275 (target_cc_option_fallback)"
+      - "/home/huiming/zephyrproject/zephyr/cmake/modules/extensions.cmake:126 (target_cc_option)"
+      - "/home/huiming/zephyrproject/zephyr/arch/common/CMakeLists.txt:37 (zephyr_cc_option)"
+    directories:
+      source: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-dc8ITl"
+      binary: "/home/huiming/\u684c\u9762/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-dc8ITl"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/huiming/zephyrproject/zephyr/cmake/modules"
+    buildResult:
+      variable: "check_fdata_sections_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0"
+      cached: true
+      stdout: |
+        Change Dir: '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-dc8ITl'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_08177/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_08177.dir/build.make CMakeFiles/cmTC_08177.dir/build
+        gmake[1]: Entering directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-dc8ITl'
+        Building C object CMakeFiles/cmTC_08177.dir/src.c.obj
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -Dcheck_fdata_sections_C__nostartfiles__nostdlib__isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include___isystem___opt_zephyr_sdk_0_17_0_arm_zephyr_eabi_bin____lib_gcc_arm_zephyr_eabi_12_2_0_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0   -fdata-sections -o CMakeFiles/cmTC_08177.dir/src.c.obj -c /home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-dc8ITl/src.c
+        Linking C executable cmTC_08177
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_08177.dir/link.txt --verbose=1
+        /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc  -nostartfiles -nostdlib -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include" -isystem "/opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/../lib/gcc/arm-zephyr-eabi/12.2.0/include-fixed" -Wl,--unresolved-symbols=ignore-in-object-files -Wl,--entry=0 CMakeFiles/cmTC_08177.dir/src.c.obj -o cmTC_08177 
+        gmake[1]: Leaving directory '/home/huiming/桌面/Projects/Legbot-RM-C/build-chassis-base/CMakeFiles/CMakeScratch/TryCompile-dc8ITl'
+        
+      exitCode: 0
+...

@@ -1,0 +1,2 @@
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ar qc libdrivers__sensor__bosch__bmi08x.a CMakeFiles/drivers__sensor__bosch__bmi08x.dir/bmi08x_accel.c.obj CMakeFiles/drivers__sensor__bosch__bmi08x.dir/bmi08x_gyro.c.obj CMakeFiles/drivers__sensor__bosch__bmi08x.dir/bmi08x.c.obj CMakeFiles/drivers__sensor__bosch__bmi08x.dir/bmi08x_accel_trigger.c.obj
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ranlib libdrivers__sensor__bosch__bmi08x.a

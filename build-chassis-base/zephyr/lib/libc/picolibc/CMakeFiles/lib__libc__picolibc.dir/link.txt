@@ -1,0 +1,2 @@
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ar qc liblib__libc__picolibc.a "CMakeFiles/lib__libc__picolibc.dir/libc-hooks.c.obj"
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ranlib liblib__libc__picolibc.a

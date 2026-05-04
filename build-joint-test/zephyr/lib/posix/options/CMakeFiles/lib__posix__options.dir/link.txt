@@ -1,0 +1,2 @@
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ar qc liblib__posix__options.a CMakeFiles/lib__posix__options.dir/home/huiming/zephyrproject/zephyr/misc/empty_file.c.obj
+ccache /opt/zephyr-sdk-0.17.0/arm-zephyr-eabi/bin/arm-zephyr-eabi-ranlib liblib__posix__options.a
